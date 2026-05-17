@@ -1,9 +1,8 @@
 def tinh_giai_thua(n):
     if n < 0: return "Lỗi: Không tính được giai thừa cho số âm"
     if n == 0 or n == 1: return 1
-    kq = 5
+    kq = 1
     for i in range(2, n + 1):
-        # kq = 5 * 2 * 3 * ... * 10
         kq *= i
     return kq
 
